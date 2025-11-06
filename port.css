@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', 'Poppins', Arial, sans-serif;
+  color: #222;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+.background-gradient {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  z-index: 0;
+  background: linear-gradient(120deg, #f6d365 0%, #fda085 40%, #a8edea 80%, #fed6e3 100%);
+  opacity: 0.85;
+  pointer-events: none;
+}
+header {
+  text-align: center;
+  padding: 4rem 1rem 2rem 1rem;
+  position: relative;
+  z-index: 1;
+}
+.profile-pic {
+  margin: 0 auto 1rem auto;
+  width: 110px; height: 110px;
+  background: linear-gradient(135deg, #a8edea 30%, #fed6e3 100%);
+  border-radius: 50%;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.12);
+  background-image: url('PICC.jpeg');
+  background-size: cover;
+  border: 5px solid #fda085;
+}
+h1 {
+  margin: 0.2rem 0 0 0;
+  font-size: 2.5rem;
+  color: #232526;
+  letter-spacing: 2px;
+}
+.subtitle {
+  color: #7f53ac;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+nav {
+  margin-top: 1rem;
+}
+nav a {
+  display: inline-block;
+  margin: 0 1rem;
+  font-weight: 500;
+  color: #232526;
+  text-decoration: none;
+  background: linear-gradient(90deg, #f6d365, #fda085);
+  border-radius: 20px;
+  padding: 0.4em 1.2em;
+  transition: background 0.3s, box-shadow 0.3s;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+nav a:hover {
+  background: linear-gradient(90deg, #a8edea, #fed6e3);
+  box-shadow: 0 2px 8px rgba(127,83,172,0.18);
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.card {
+  background: rgba(255,255,255,0.95);
+  border-radius: 20px;
+  box-shadow: 0 2px 20px rgba(173,216,230,0.1);
+  margin-bottom: 2rem;
+  padding: 2rem 2rem;
+  transition: box-shadow 0.3s;
+}
+.card:hover {
+  box-shadow: 0 6px 36px rgba(253,160,133,0.18);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.project {
+  padding: 1.3rem;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+  box-shadow: 0 1px 6px rgba(127,83,172,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.project:hover {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 6px 24px rgba(246,211,101,0.25);
+}
+.project h3 {
+  margin-top: 0;
+  color: #fda085;
+  font-size: 1.2rem;
+}
+.project p {
+  color: #232526;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem 0 2rem 0;
+  color: #232526;
+  font-size: 1rem;
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  header {
+    padding: 2rem 0.5rem 1.5rem 0.5rem;
+  }
+  .card {
+    padding: 1.2rem 1rem;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
